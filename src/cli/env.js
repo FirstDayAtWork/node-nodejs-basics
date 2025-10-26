@@ -1,4 +1,4 @@
-
+import process from 'process'
 
 const parseEnv = () => {
   let result = '';
